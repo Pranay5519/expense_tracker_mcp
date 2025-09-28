@@ -1,0 +1,16 @@
+# Object file
+*.o
+
+# Ada Library Information
+*.ali
+.env
+expenses.db
+.history
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+instance/
+.webassets-cache
+venv/
